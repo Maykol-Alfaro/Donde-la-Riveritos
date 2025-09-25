@@ -83,3 +83,8 @@
               /* relleno donde falte */
               object-position: 50% 20%;
           }
+
+        .mapas{
+            display: flex;
+            
+        }
