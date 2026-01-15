@@ -1,90 +1,108 @@
-          body {
-              background: url('https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?auto=format&fit=crop&w=1600&q=80') no-repeat center center fixed;
-              background-size: cover;
-              font-family: 'Segoe UI', sans-serif;
-              color: #2e2e2e;
-          }
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7f2;
+    color: #2e2e2e;
+}
 
-          .overlay {
-              background-color: rgba(255, 255, 255, 0.95);
-              padding-top: 4rem;
-              padding-bottom: 4rem;
-          }
+.navbar-brand {
+    font-weight: bold;
+    color: #2e7d32;
+}
 
-          .navbar-brand span {
-              background: linear-gradient(90deg, #4caf50, #8bc34a);
-              background-clip: text;
-              -webkit-background-clip: text;
-              -webkit-text-fill-color: transparent;
-              font-weight: bold;
-              font-size: 1.4rem;
-          }
+.hero {
+    background: #ffffff;
+    padding: 6rem 0;
+}
 
-          h2 {
-              color: #388e3c;
-              font-weight: bold;
-          }
+.hero h1 {
+    color: #2e7d32;
+    font-weight: bold;
+}
 
-          .card {
-              border: none;
-              transition: transform 0.3s ease;
-          }
+.confianza {
+    background: #ffffff;
+    padding: 4rem 0;
+}
 
-          .card:hover {
-              transform: scale(1.03);
-          }
+.confianza h4 {
+    color: #2e7d32;
+    margin-bottom: 1rem;
+}
 
-          .card-title {
-              color: #2e7d32;
-              text-transform: capitalize;
-          }
+.catalogo {
+    background: #f1f8e9;
+    padding: 5rem 0;
+}
 
-          .bg-soft-green {
-              background-color: #f1f8e9;
-          }
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
 
-          .stock-status {
-              font-weight: bold;
-          }
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
 
-          .stock-yes {
-              color: #4caf50;
-          }
+.price {
+    font-weight: bold;
+    color: #388e3c;
+}
 
-          .stock-no {
-              color: #d32f2f;
-          }
+.mapa {
+    padding: 5rem 0;
+    background: #ffffff;
+}
 
-          .whatsapp-float {
-              position: fixed;
-              bottom: 20px;
-              right: 20px;
-              background-color: #25d366;
-              color: white;
-              font-size: 28px;
-              padding: 12px 16px;
-              border-radius: 50%;
-              box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-              text-decoration: none;
-              z-index: 999;
-              transition: background-color 0.3s ease;
-          }
+.map-container {
+    width: 100%;
+    height: 300px;
+    border-radius: 8px;
+    overflow: hidden;
+}
 
-          .whatsapp-float:hover {
-              background-color: #1ebe5d;
-          }
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
 
-          .card-img-top {
-              width: 100%;
-              height: 200px;
-              object-fit: contain;
-              /* mantiene todo visible */
-              background-color: white;
-              /* relleno donde falte */
-              object-position: 50% 20%;
-          }
+.footer {
+    background: #2e7d32;
+    color: white;
+    padding: 1.5rem 0;
+}
 
-        .mapas{
-            display: flex;
-            
-        }
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: white;
+    font-size: 26px;
+    padding: 14px 18px;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* GALERIA */
+.galeria {
+    background: #ffffff;
+    padding: 5rem 0;
+}
+
+.carousel-inner img {
+    height: 320px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Ajuste solo para PC */
+@media (min-width: 992px) {
+    .carousel-inner img {
+        object-fit: contain;
+        background-color: #4797e7;
+    }
+}
